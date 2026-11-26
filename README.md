@@ -1,6 +1,6 @@
 # J-Dawgs Video Editing
 
-Video editing by J-Dawgs Industries — a room of The J-Dawgs Complete Studio.
+Video editing by J-Dawgs Industries LLC — a room of The J-Dawgs Complete Studio.
 
 - Video Short — $20
 - Video Long — $75
@@ -14,4 +14,4 @@ Order via the hub: https://jdawgsindustries.com/
 
 No ads. We never sell your information.
 
-© J-Dawgs Industries
+© J-Dawgs Industries LLC
